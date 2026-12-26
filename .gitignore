@@ -39,6 +39,3 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
-
-# api key router
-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
